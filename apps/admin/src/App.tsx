@@ -221,8 +221,8 @@ export function App() {
     <main>
       <header>
         <div>
-          <p className="brand">CodeWallah</p>
-          <h1>CodeWallah Exam Guard</h1>
+          <p className="brand">Exam Guard</p>
+          <h1>Admin Dashboard</h1>
         </div>
         {auth && (
           <button type="button" className="secondary" onClick={expire}>

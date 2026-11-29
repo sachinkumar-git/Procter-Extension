@@ -53,7 +53,7 @@ The extension ID must be stable, as the API's CORS setting depends on it. A pack
 
 ## 5. Install the agent
 
-1. Copy the published folder to a read-only location such as `C:\Program Files\CodeWallah\ExamGuard`, using IT's normal software process.
+1. Copy the published folder to a read-only location such as `C:\Program Files\ExamGuard`, using IT's normal software process.
 2. Start it per user at sign-in, such as through a shortcut in the all-users Startup folder. It must run in the candidate's own session, and does not need administrator rights.
 3. The agent is unsigned, so Windows SmartScreen or antivirus may warn. A code-signing certificate usually costs money, so IT should allowlist it or the organiser should decide whether to buy one.
 

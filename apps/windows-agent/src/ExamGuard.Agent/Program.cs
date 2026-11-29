@@ -1,6 +1,6 @@
 using ExamGuard.Agent;
 
-using var instance = new Mutex(true, @"Local\CodeWallahExamGuardAgent", out var isFirstInstance);
+using var instance = new Mutex(true, @"Local\ExamGuardAgent", out var isFirstInstance);
 if (!isFirstInstance)
 {
     return;
@@ -30,7 +30,7 @@ try
 }
 catch (Exception error) when (error is InvalidOperationException or UriFormatException or System.Text.Json.JsonException)
 {
-    MessageBox.Show($"Exam Guard configuration is invalid: {error.Message}", "CodeWallah Exam Guard");
+    MessageBox.Show($"Exam Guard configuration is invalid: {error.Message}", "Exam Guard");
     return;
 }
 

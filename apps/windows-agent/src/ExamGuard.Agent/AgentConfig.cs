@@ -19,7 +19,6 @@ public sealed class AgentConfig
 
     public static string DefaultDataDirectory => Path.Combine(
         Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
-        "CodeWallah",
         "ExamGuard");
 
     public static AgentConfig Load(string path)

@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "private": true,
   "type": "module",
-  "description": "CodeWallah Exam Guard monorepo",
+  "description": "Exam Guard monorepo",
   "engines": {
     "node": "^22.12.0"
   },

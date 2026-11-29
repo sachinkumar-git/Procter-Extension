@@ -23,7 +23,7 @@ Events are signals for an invigilator to review with the full timeline and conte
 
 ## Candidate notice (template)
 
-> **CodeWallah Exam Guard monitoring notice**
+> **Exam Guard monitoring notice**
 >
 > During this exam, [COLLEGE NAME] will record activity signals from this computer: switching Chrome tabs, opening new tabs, Chrome losing focus, the browser entering or leaving fullscreen, and the name of the application in the foreground.
 >

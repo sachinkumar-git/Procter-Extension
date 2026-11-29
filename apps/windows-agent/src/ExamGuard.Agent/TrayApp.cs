@@ -18,7 +18,7 @@ public sealed class TrayApp : ApplicationContext
         menu.Items.Add(statusItem);
         menu.Items.Add(new ToolStripSeparator());
         menu.Items.Add("Pair with exam session...", null, (_, _) => ShowPairing());
-        menu.Items.Add("What is recorded?", null, (_, _) => MessageBox.Show(Notice, "CodeWallah Exam Guard"));
+        menu.Items.Add("What is recorded?", null, (_, _) => MessageBox.Show(Notice, "Exam Guard"));
         menu.Items.Add("Exit", null, async (_, _) => await ExitAsync());
 
         icon = new NotifyIcon
@@ -33,7 +33,7 @@ public sealed class TrayApp : ApplicationContext
         core.StateChanged += state => ui.Post(_ => Render(state), null);
         core.Resume();
         Render(core.State);
-        icon.ShowBalloonTip(8000, "CodeWallah Exam Guard is running", Notice, ToolTipIcon.Info);
+        icon.ShowBalloonTip(8000, "Exam Guard is running", Notice, ToolTipIcon.Info);
     }
 
     private void Render(AgentState state)

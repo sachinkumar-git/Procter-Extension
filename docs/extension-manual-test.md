@@ -8,7 +8,7 @@ Unit tests use a simulated Chrome. Only this procedure confirms real browser beh
 2. Run `npm run build`.
 3. Open `chrome://extensions`, enable **Developer mode**, choose **Load unpacked**, and select `apps/extension/dist`.
 4. Add `chrome-extension://<id>` to `CORS_ALLOWED_ORIGINS`, and restart the API.
-5. Pin **CodeWallah Exam Guard** to the toolbar.
+5. Pin **Exam Guard** to the toolbar.
 6. Open any ordinary web page as the mock exam tab. Do not use a live HackerRank contest without the required permission.
 
 Events appear in the dashboard timeline. The popup's **Recent events** only lists events not yet uploaded.

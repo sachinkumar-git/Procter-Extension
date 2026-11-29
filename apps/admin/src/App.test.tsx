@@ -55,7 +55,7 @@ const event: TimelineEvent = {
 describe("App", () => {
   it("shows the sign-in form first", () => {
     const html = renderToString(<App />);
-    expect(html).toContain("CodeWallah Exam Guard");
+    expect(html).toContain("Exam Guard");
     expect(html).toContain("Sign in");
   });
 });
